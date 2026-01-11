@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\2758934s\\source\\repos\\UGRacing.SolidWorksAddIn\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{73B94EE6-BC16-49B2-824D-4C4E114859AC}|UGRacing.SolidWorksAddIn.csproj|c:\\users\\2758934s\\source\\repos\\ugracing.solidworksaddin\\ugrtaskpane.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73B94EE6-BC16-49B2-824D-4C4E114859AC}|UGRacing.SolidWorksAddIn.csproj|solutionrelative:ugrtaskpane.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73B94EE6-BC16-49B2-824D-4C4E114859AC}|UGRacing.SolidWorksAddIn.csproj|c:\\users\\2758934s\\source\\repos\\ugracing.solidworksaddin\\designvaultclient.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{73B94EE6-BC16-49B2-824D-4C4E114859AC}|UGRacing.SolidWorksAddIn.csproj|solutionrelative:designvaultclient.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73B94EE6-BC16-49B2-824D-4C4E114859AC}|UGRacing.SolidWorksAddIn.csproj|c:\\users\\2758934s\\source\\repos\\ugracing.solidworksaddin\\ugrtaskpane.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{73B94EE6-BC16-49B2-824D-4C4E114859AC}|UGRacing.SolidWorksAddIn.csproj|solutionrelative:ugrtaskpane.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73B94EE6-BC16-49B2-824D-4C4E114859AC}|UGRacing.SolidWorksAddIn.csproj|c:\\users\\2758934s\\source\\repos\\ugracing.solidworksaddin\\mainmenupage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73B94EE6-BC16-49B2-824D-4C4E114859AC}|UGRacing.SolidWorksAddIn.csproj|solutionrelative:mainmenupage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73B94EE6-BC16-49B2-824D-4C4E114859AC}|UGRacing.SolidWorksAddIn.csproj|c:\\users\\2758934s\\source\\repos\\ugracing.solidworksaddin\\mainmenupage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{73B94EE6-BC16-49B2-824D-4C4E114859AC}|UGRacing.SolidWorksAddIn.csproj|solutionrelative:mainmenupage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73B94EE6-BC16-49B2-824D-4C4E114859AC}|UGRacing.SolidWorksAddIn.csproj|c:\\users\\2758934s\\source\\repos\\ugracing.solidworksaddin\\designvaultclient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{73B94EE6-BC16-49B2-824D-4C4E114859AC}|UGRacing.SolidWorksAddIn.csproj|solutionrelative:designvaultclient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainMenuPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\2758934s\\source\\repos\\UGRacing.SolidWorksAddIn\\MainMenuPage.xaml.cs",
+              "RelativeDocumentMoniker": "MainMenuPage.xaml.cs",
+              "ToolTip": "C:\\Users\\2758934s\\source\\repos\\UGRacing.SolidWorksAddIn\\MainMenuPage.xaml.cs",
+              "RelativeToolTip": "MainMenuPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAYwAcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T01:53:55.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainMenuPage.xaml",
+              "DocumentMoniker": "C:\\Users\\2758934s\\source\\repos\\UGRacing.SolidWorksAddIn\\MainMenuPage.xaml",
+              "RelativeDocumentMoniker": "MainMenuPage.xaml",
+              "ToolTip": "C:\\Users\\2758934s\\source\\repos\\UGRacing.SolidWorksAddIn\\MainMenuPage.xaml",
+              "RelativeToolTip": "MainMenuPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-11T01:53:46.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UGRTaskPane.xaml",
+              "DocumentMoniker": "C:\\Users\\2758934s\\source\\repos\\UGRacing.SolidWorksAddIn\\UGRTaskPane.xaml",
+              "RelativeDocumentMoniker": "UGRTaskPane.xaml",
+              "ToolTip": "C:\\Users\\2758934s\\source\\repos\\UGRacing.SolidWorksAddIn\\UGRTaskPane.xaml",
+              "RelativeToolTip": "UGRTaskPane.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-05T00:10:05.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DesignVaultClient.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\2758934s\\source\\repos\\UGRacing.SolidWorksAddIn\\DesignVaultClient.xaml.cs",
+              "RelativeDocumentMoniker": "DesignVaultClient.xaml.cs",
+              "ToolTip": "C:\\Users\\2758934s\\source\\repos\\UGRacing.SolidWorksAddIn\\DesignVaultClient.xaml.cs",
+              "RelativeToolTip": "DesignVaultClient.xaml.cs",
+              "ViewState": "AgIAAMoAAAAAAAAAAAAswOcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T23:56:33.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UGRTaskPane.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\2758934s\\source\\repos\\UGRacing.SolidWorksAddIn\\UGRTaskPane.xaml.cs",
+              "RelativeDocumentMoniker": "UGRTaskPane.xaml.cs",
+              "ToolTip": "C:\\Users\\2758934s\\source\\repos\\UGRacing.SolidWorksAddIn\\UGRTaskPane.xaml.cs",
+              "RelativeToolTip": "UGRTaskPane.xaml.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAADwvzkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T23:55:57.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DesignVaultClient.xaml",
+              "DocumentMoniker": "C:\\Users\\2758934s\\source\\repos\\UGRacing.SolidWorksAddIn\\DesignVaultClient.xaml",
+              "RelativeDocumentMoniker": "DesignVaultClient.xaml",
+              "ToolTip": "C:\\Users\\2758934s\\source\\repos\\UGRacing.SolidWorksAddIn\\DesignVaultClient.xaml",
+              "RelativeToolTip": "DesignVaultClient.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-04T23:56:27.372Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

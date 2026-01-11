@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\2758934s\\source\\repos\\UGRacing.SolidWorksAddIn\\UGRacing.SolidWorksAddIn.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\2758934s\\source\\repos\\UGRacing.SolidWorksAddIn\\UGRacing.SolidWorksAddIn.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\2758934s\\source\\repos\\UGRacing.SolidWorksAddIn\\UGRacing.SolidWorksAddIn.csproj",
+        "projectName": "UGRacing.SolidWorksAddIn",
+        "projectPath": "C:\\Users\\2758934s\\source\\repos\\UGRacing.SolidWorksAddIn\\UGRacing.SolidWorksAddIn.csproj",
+        "packagesPath": "C:\\Users\\2758934s\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\2758934s\\source\\repos\\UGRacing.SolidWorksAddIn\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\2758934s\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net48-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net48": {
+            "targetAlias": "net48-windows",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net48": {
+          "targetAlias": "net48-windows",
+          "dependencies": {
+            "CADBooster.SolidDna": {
+              "target": "Package",
+              "version": "[3.2.0, )"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
